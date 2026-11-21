@@ -32,3 +32,12 @@
 @import "_plyr/plyr.styl"
 @import "_timeline/timeline.styl"
 @import "_badge/badge.styl"
+
+// cross-fade between pages; Stylus does not know @view-transition, so pass it through as plain CSS
+@css {
+  @media (prefers-reduced-motion: no-preference) {
+    @view-transition {
+      navigation: auto;
+    }
+  }
+}
