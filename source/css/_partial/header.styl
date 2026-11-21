@@ -112,6 +112,9 @@
   .header-nav-separator
     margin 0 0 0 0.5rem
 
+  .hamburger-wrapper
+    display none
+
 html:not([data-scroll='0'])
   .header
     position sticky
@@ -260,6 +263,7 @@ html:not([data-scroll='0'])
               padding 0.5rem
 
       .hamburger-wrapper
+        display block
         position relative
         margin 0 
         height 30px
@@ -271,6 +275,10 @@ html:not([data-scroll='0'])
         position: relative
         width: 30px
         height: 30px
+        padding: 0
+        border: 0
+        background: none
+        color: inherit
         cursor: pointer
         z-index: 101
         

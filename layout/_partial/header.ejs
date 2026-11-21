@@ -11,7 +11,7 @@
           <span><%- theme.header.title %></span></a>
       </div>
     </div>
-    <nav class="header-nav" aria-label="Navegación principal">
+    <nav class="header-nav" id="main-nav" aria-label="Navegación principal">
       <ul class="nav">
         <% if (theme.nav) { %>
         <% theme.nav.forEach(function(item, index) { %>
@@ -25,11 +25,11 @@
       </ul>
     </nav>
     <div class="hamburger-wrapper">
-      <div class="hamburger" role="button" aria-label="Menú" aria-expanded="false">
+      <button type="button" class="hamburger" aria-label="Menú" aria-controls="main-nav" aria-expanded="false">
         <span></span>
         <span></span>
         <span></span>
-      </div>
+      </button>
     </div>
   </div>
 </header>
