@@ -76,6 +76,10 @@ if (!ogImage) ogImage = config.url + '/icons/apple-touch-icon.png';
 <meta property="og:site_name" content="<%= config.title %>">
 <meta property="og:image" content="<%- ogImage %>">
 
+<link rel="preload" href="<%- url_for('fonts/EBGaramond/EBGaramond-VariableFont_wght.woff2') %>" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="<%- url_for('fonts/Montserrat/Montserrat-VariableFont_wght.woff2') %>" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="<%- url_for('fonts/PirataOne/PirataOne-Regular.woff2') %>" as="font" type="font/woff2" crossorigin>
+
 <%# css list %>
 <% if (theme.stylesheets !== undefined && theme.stylesheets.length > 0) { %>
 <!-- stylesheets list from _config.yml -->
